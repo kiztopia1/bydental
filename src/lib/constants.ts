@@ -175,7 +175,7 @@ export const GALLERY = [
     before:
       "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=400&fit=crop",
     after:
-      "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1609840114035-3c981b782dfa?w=600&h=400&fit=crop",
     note: "Single-tooth implant with custom crown.",
   },
   {
@@ -196,10 +196,6 @@ export const CLINIC_PHOTOS = [
   {
     src: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&h=500&fit=crop",
     alt: "Dental equipment and hygiene standards",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=800&h=500&fit=crop",
-    alt: "Patient consultation area",
   },
 ] as const;
 
