@@ -74,7 +74,7 @@ export default function Hero() {
           >
             <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface sm:aspect-[5/6]">
               <Image
-                src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=800&h=1000&fit=crop&crop=face"
+                src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&h=1000&fit=crop&crop=face"
                 alt="Confident patient with a healthy smile at B.Y. Speciality Dental Clinic"
                 fill
                 className="object-cover"

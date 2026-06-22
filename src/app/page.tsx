@@ -3,6 +3,7 @@ import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import Hero from "@/components/sections/Hero";
 import Stats from "@/components/sections/Stats";
+import Credentials from "@/components/sections/Credentials";
 import About from "@/components/sections/About";
 import Services from "@/components/sections/Services";
 import Specialists from "@/components/sections/Specialists";
@@ -19,6 +20,7 @@ export default function Home() {
       <main>
         <Hero />
         <Stats />
+        <Credentials />
         <About />
         <Services />
         <Specialists />
